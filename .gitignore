@@ -1,0 +1,44 @@
+# Backend build output
+backend/**/bin/
+backend/**/obj/
+backend/**/TestResults/
+
+# Backend local data
+backend/**/todos.db
+backend/**/todos.db-*
+backend/**/*.db
+backend/**/*.db-*
+
+# Frontend dependencies and build output
+frontend/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Environment and local overrides
+.env
+.env.*
+!.env.example
+*.local
+
+# IDE / editor files
+.vscode/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.ntvs*
+*.njsproj
+*.sw?
+
+# OS files
+.DS_Store
+Thumbs.db
